@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+  <main class="container">
+    <article style="max-width: 480px; margin: 3rem auto;">
+      <hgroup>
+        <h1>Criar conta</h1>
+        <p>Preencha os dados abaixo para se cadastrar</p>
+      </hgroup>
+
+      <form id="cadastro-form">
+        <label for="nome">
+          Nome
+          <input type="text" id="nome"name="nome"placeholder="Seu nome completo" minlength="3" required>
+        </label>
+
+        <label for="email">
+          E-mail
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </label>
+
+        <label for="usuario">
+          Usuário
+          <input type="text" id="usuario" name="usuario" placeholder="Escolha um nome de usuário" title="Use de 3 a 20 caracteres: letras, números ou underscore (_)" required>
+        </label>
+
+        <div class="grid">
+          <label for="senha">
+            Senha
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha" minlength="6" required>
+          </label>
+
+          <label for="confirmar-senha">
+            Confirmação de senha
+            <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Repita sua senha" minlength="6" required>
+          </label>
+        </div>
+
+        <label for="genero">
+          Gênero
+          <select id="genero" name="genero" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="feminino">Feminino</option>
+            <option value="masculino">Masculino</option>
+            <option value="outro">Outro</option>
+            <option value="prefiro-nao-informar">Prefiro não informar</option>
+          </select>
+        </label>
+
+        <label for="data-nascimento">
+          Data de nascimento
+          <input type="date" id="data-nascimento" name="data-nascimento" required>
+        </label>
+
+        <button type="submit">Cadastrar</button>
+      </form>
+
+      <footer style="margin-top: 1.5rem; text-align: center;">
+        <p>
+          Já possui uma conta?
+          <a href="index.html">Entrar</a>
+        </p>
+      </footer>
+    </article>
+  </main>
+
+</body>
+</html>
